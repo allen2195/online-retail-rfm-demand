@@ -1,0 +1,7 @@
+segment,customers,revenue,avg_orders,avg_spend,revenue_share_pct,customer_share_pct
+Champions,1121,5871961.53,10.05,5238.15,65.89,25.84
+Loyal,821,1385600.27,3.69,1687.7,15.55,18.93
+At risk,661,826438.37,3.41,1250.28,9.27,15.24
+Needs attention,758,366665.42,1.16,483.73,4.11,17.47
+Lost,667,317573.74,1.06,476.12,3.56,15.38
+New / promising,310,143168.57,1.25,461.83,1.61,7.15
