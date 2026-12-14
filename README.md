@@ -26,6 +26,18 @@ Which customers drive repeat revenue, which products drive demand, and when does
 - Thursday is the biggest weekday at GBP 2,203,161 across the year.
 - The top 10 products bring in only 9.1% of revenue, so demand is spread across a long tail. The top product is REGENCY CAKESTAND 3 TIER at GBP 174,485.
 
+## Who this is for and what to do with it
+
+Stakeholder question: a retail or demand planning manager asks, which customers should we protect, which should we win back, and when should we stock and staff for peak demand?
+
+Recommendation:
+- Protect Champions first. They are 25.8% of identified customers but 65.9% of identified revenue, so early access, reliable stock for their top products and fast service for this group protects most of the revenue.
+- Win back At risk customers next. They are 15.2% of customers and 9.3% of identified revenue, frequent buyers who have gone quiet, so a targeted win-back offer is cheaper than acquiring new customers.
+- Plan stock and staffing for the pre-Christmas peak, not a flat year. November revenue was about 2.9 times February, and demand already climbs from August, so buying and staffing decisions need to be made by late summer.
+- Do not over-focus on top products. The top 10 products are only 9.1% of revenue, so availability across the long tail matters more than perfect stock on a few lines.
+- Staff Thursday properly. It is the biggest weekday for revenue in this data.
+
+
 ## Charts
 - `charts/monthly_revenue.png`: monthly revenue with the pre-Christmas peak
 - `charts/rfm_segment_revenue.png`: revenue share by RFM segment
